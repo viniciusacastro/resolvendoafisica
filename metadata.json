@@ -1,0 +1,5 @@
+{
+  "name": "Resolvedor de Física com IA",
+  "description": "Uma plataforma online que usa a IA Gemini para resolver exercícios de física para estudantes do ensino médio e superior, aceitando entrada via texto, PDF ou imagem.",
+  "requestFramePermissions": []
+}
